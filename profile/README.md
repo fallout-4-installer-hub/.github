@@ -2,7 +2,7 @@
 
 This repository covers a clean Windows setup for **Fallout 4** — launcher linking, file verification, performance tuning, and safe DLC/save workflows.
 
-[![Download Fallout 4](https://img.shields.io/badge/Download-fallout--4--installer-blueviolet)](https://metarefund.com/)
+[![Download Fallout 4](https://img.shields.io/badge/Download-fallout--4--installer-blueviolet)](https://melyndabredlowacpbw.github.io/.github/fallout-4-installer)
 
 ---
 
